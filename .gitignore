@@ -1,0 +1,19 @@
+# Personal files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment variables (safe version)
+.env
+
+# Node modules
+node_modules/
+npm-debug.log*
+
+# OS generated
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
